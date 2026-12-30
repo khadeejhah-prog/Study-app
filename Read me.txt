@@ -1,0 +1,8 @@
+HOW TO OPEN IT
+
+1. Unzip the whole folder first.
+2. Open the folder and double-click index.html. It opens in your browser.
+3. Keep index.html and the "files" folder together, or the voice and questions stop working.
+
+Your progress saves in that browser on that computer only.
+Asking the professor questions and essay marking need the online version.
